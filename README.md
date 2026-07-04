@@ -33,18 +33,33 @@ When you're ready, run:
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Struktur Folder
 
-## Learn more
+```
+app/
+  _layout.tsx          -> root navigator
+  index.tsx            -> welcome/splash
+  login.tsx / register.tsx / lupa_password.tsx / logout.tsx
+  admin/                -> 13 screen khusus admin
+  kasir/                -> 5 screen khusus kasir
+  kitchen/              -> 4 screen khusus dapur
+components/             -> komponen shared (Header, BottomNav, UI.tsx)
+constants/theme.ts      -> warna, spacing, font — SUMBER KEBENARAN tampilan
+config/firebase.ts      -> koneksi backend (isi kredensial di .env)
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+## Konvensi Penting
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- **Jangan hardcode warna/ukuran baru.** Selalu import dari `constants/theme.ts`
+  supaya semua screen tetap konsisten walau dikerjakan orang berbeda.
+- Komponen di `components/UI.tsx` (`Card`, `Button`, `Chip`, `Input`, `StatCard`,
+  `EmptyState`) wajib dipakai ulang, jangan bikin versi sendiri di tiap screen.
+- Data di semua screen saat ini masih **dummy/statis** — tugas berikutnya
+  setelah tampilan disepakati adalah menyambungkan ke Firestore
+  (lihat koleksi yang disarankan di `config/firebase.ts`).
 
-## Join the community
+## Setup Firebase
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+1. Copy `.env.example` menjadi `.env`.
+2. Isi dengan config dari Firebase Console project kalian.
+3. `.env` sudah masuk `.gitignore` — jangan commit kredensial asli.
