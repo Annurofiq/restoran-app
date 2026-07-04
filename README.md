@@ -1,8 +1,4 @@
-# Welcome to your Expo app 👋
-
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
-
-## Get started
+# Get started
 
 1. Install dependencies
 
@@ -16,15 +12,6 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
 ## Get a fresh project
 
 When you're ready, run:
@@ -33,20 +20,26 @@ When you're ready, run:
 npm run reset-project
 ```
 
+## Jobdesk
+
+A : Auth (login/register/logout), layout, komponen shared (navbar/footer), setup Firebase
+B : Admin: kategori menu, menu, meja, pelanggan, pengaturan
+C : Admin: dashboard, pesanan, dapur, pembayaran, semua laporan
+D : Seluruh modul kasir
+E : Seluruh modul dapur/kitchen
+
 ## Struktur Folder
 
-```
 app/
-  _layout.tsx          -> root navigator
-  index.tsx            -> welcome/splash
-  login.tsx / register.tsx / lupa_password.tsx / logout.tsx
-  admin/                -> 13 screen khusus admin
-  kasir/                -> 5 screen khusus kasir
-  kitchen/              -> 4 screen khusus dapur
-components/             -> komponen shared (Header, BottomNav, UI.tsx)
-constants/theme.ts      -> warna, spacing, font — SUMBER KEBENARAN tampilan
-config/firebase.ts      -> koneksi backend (isi kredensial di .env)
-```
+\_layout.tsx -> root navigator
+index.tsx -> welcome/splash
+login.tsx / register.tsx / lupa_password.tsx / logout.tsx
+admin/ -> 13 screen khusus admin
+kasir/ -> 5 screen khusus kasir
+kitchen/ -> 4 screen khusus dapur
+components/ -> komponen shared (Header, BottomNav, UI.tsx)
+constants/theme.ts -> warna, spacing, font — SUMBER KEBENARAN tampilan
+config/firebase.ts -> koneksi backend (isi kredensial di .env)
 
 ## Konvensi Penting
 
